@@ -18,5 +18,12 @@
     iverilog -g2012 -o sim fifo.sv tb_fifo.sv
     vvp sim
 
+## Results
+Tested in Vivado XSim and Icarus Verilog: TEST PASSED.
+
+![FIFO fill and drain waveform](waveform.png)
+
+*`full` asserts after 16 writes, data is read out in order, and `empty` asserts once drained.*
+
 ## To add
-SVA assertions, covergroups, waveform screenshots.
+SVA assertions and covergroups.
